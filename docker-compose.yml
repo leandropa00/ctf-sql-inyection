@@ -1,0 +1,9 @@
+services:
+  ctf-sqli:
+    build: .
+    container_name: ctf-sqli-app
+    ports:
+      - "8000:80"
+    volumes:
+      - .:/var/www/html/
+    restart: unless-stopped
