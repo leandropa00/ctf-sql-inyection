@@ -20,7 +20,10 @@ try {
     if ($stmt->fetchColumn() == 0) {
         // El flag está en el password de un usuario admin o en un campo específico
         $pdo->exec("INSERT INTO users (username, password, role) VALUES ('admin', 'CTF{SQL_Injection_Is_Fun_2026}', 'admin')");
-        $pdo->exec("INSERT INTO users (username, password, role) VALUES ('user', 'password123', 'user')");
+        $pdo->exec("INSERT INTO users (username, password, role) VALUES ('user1', 'password123', 'user')");
+        $pdo->exec("INSERT INTO users (username, password, role) VALUES ('user2', 'secret456', 'user')");
+        $pdo->exec("INSERT INTO users (username, password, role) VALUES ('guest', 'guest', 'guest')");
+        $pdo->exec("INSERT INTO users (username, password, role) VALUES ('dev', 'dev_pass_2026', 'developer')");
     }
 
 } catch (PDOException $e) {

@@ -21,14 +21,17 @@
         <p>Selecciona una ruta para practicar o ver la diferencia.</p>
         
         <div class="links">
-            <a href="login_vulnerable.php" class="link-button vulnerable">Ruta Vulnerable (SQLi)</a>
+            <a href="login_vulnerable.php" class="link-button vulnerable">Ruta Vulnerable (Bypass & UNION)</a>
             <a href="login_seguro.php" class="link-button secure">Ruta Segura (Prepared Statements)</a>
         </div>
 
         <div class="info">
-            <h3>Objetivo:</h3>
-            <p>Accede como el usuario <strong>admin</strong> sin conocer su contraseña para obtener la FLAG.</p>
-            <p><strong>Pista:</strong> El login vulnerable usa concatenación directa de strings en la consulta SQL.</p>
+            <h3>Objetivos:</h3>
+            <ul>
+                <li><strong>Bypass:</strong> Accede como <code>admin</code> sin contraseña.</li>
+                <li><strong>UNION:</strong> Extrae todas las contraseñas de la tabla <code>users</code>.</li>
+            </ul>
+            <p><strong>Pista:</strong> El login vulnerable usa concatenación directa de strings.</p>
         </div>
     </div>
 </body>
